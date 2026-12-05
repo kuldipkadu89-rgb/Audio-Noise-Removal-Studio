@@ -1,8 +1,7 @@
 streamlit
-numpy==1.26.4
+numpy
 soundfile
 noisereduce
-pandas==2.2.3
+pandas
 matplotlib
 scipy
-pyarrow==17.0.0
